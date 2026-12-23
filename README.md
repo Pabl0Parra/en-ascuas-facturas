@@ -88,7 +88,23 @@ The application allows you to:
 
 ## 🖼 Screenshots
 
-> _Add screenshots here_
+_Demo data: the company, clients and documents shown are fictional._
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="docs/screenshots/00-welcome.jpg" alt="Welcome screen" width="200"/><br/><sub><b>Welcome</b></sub></td>
+      <td align="center"><img src="docs/screenshots/01-home.png" alt="Home screen" width="200"/><br/><sub><b>Home</b></sub></td>
+      <td align="center"><img src="docs/screenshots/02-new-invoice.png" alt="New invoice with a client selected" width="200"/><br/><sub><b>New invoice</b></sub></td>
+      <td align="center"><img src="docs/screenshots/03-invoice-lines.png" alt="Invoice line items" width="200"/><br/><sub><b>Line items</b></sub></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/screenshots/04-clients.png" alt="Client list" width="200"/><br/><sub><b>Clients</b></sub></td>
+      <td align="center"><img src="docs/screenshots/05-history.png" alt="Document history" width="200"/><br/><sub><b>History</b></sub></td>
+      <td align="center" colspan="2"><img src="docs/screenshots/06-invoice-pdf.png" alt="Generated A4 invoice PDF" width="380"/><br/><sub><b>Generated PDF</b></sub></td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -321,7 +337,23 @@ La aplicación permite:
 
 ## 🖼 Capturas
 
-> _Añade aquí capturas de pantalla de la aplicación_
+_Datos de demostración: la empresa, los clientes y los documentos que aparecen son ficticios._
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="docs/screenshots/00-welcome.jpg" alt="Pantalla de bienvenida" width="200"/><br/><sub><b>Bienvenida</b></sub></td>
+      <td align="center"><img src="docs/screenshots/01-home.png" alt="Pantalla principal" width="200"/><br/><sub><b>Inicio</b></sub></td>
+      <td align="center"><img src="docs/screenshots/02-new-invoice.png" alt="Nueva factura con cliente seleccionado" width="200"/><br/><sub><b>Nueva factura</b></sub></td>
+      <td align="center"><img src="docs/screenshots/03-invoice-lines.png" alt="Líneas de detalle de la factura" width="200"/><br/><sub><b>Líneas de detalle</b></sub></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/screenshots/04-clients.png" alt="Listado de clientes" width="200"/><br/><sub><b>Clientes</b></sub></td>
+      <td align="center"><img src="docs/screenshots/05-history.png" alt="Historial de documentos" width="200"/><br/><sub><b>Historial</b></sub></td>
+      <td align="center" colspan="2"><img src="docs/screenshots/06-invoice-pdf.png" alt="Factura en PDF A4 generada" width="380"/><br/><sub><b>PDF generado</b></sub></td>
+    </tr>
+  </table>
+</div>
 
 ---
 
